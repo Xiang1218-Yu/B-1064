@@ -1,0 +1,12 @@
+services:
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: admin-frontend-repo12
+    ports:
+      - "3000:80"
+    restart: always
+
+# 按照 rules 要求：只生成前端代码，但需要支持一键启动
+# 端口 3207 为 repo12 (207) 对应的约点端口
